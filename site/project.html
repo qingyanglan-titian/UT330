@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Final project — Qingyang Lan</title>
-<meta name="description" content="Final project for UT330.">
+<title>LevelSync: Drone Delivery and Human Wayfinding — Qingyang Lan</title>
+<meta name="description" content="LevelSync: research context, user journey, design development, and evaluation of a speculative drone-pickup experience in Chongqing 2035.">
 <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
 <link rel="stylesheet" href="css/custom.css">
 </head>
@@ -12,34 +12,160 @@
 <body>
 
 <header>
-  <h1>Final project</h1>
+  <h1>Final Project · LevelSync</h1>
   <nav>
     <a href="index.html">Home</a>
     <a href="entries/index.html">Log</a>
-    <a href="project.html" aria-current="page">Project</a>
+    <a href="midterm.html">Midterm</a>
+    <a href="project.html" aria-current="page">Final Project</a>
     <a href="about.html">About</a>
   </nav>
 </header>
 
 <main>
+<p class="eyebrow">Qingyang Lan · Yichao Gao · Ziyue Jia<br>UT330 Final Project · Fall 2026</p>
+<p class="project-lead">Drone Delivery and Human Wayfinding</p>
+<p><strong>LevelSync is a speculative mobile pickup experience for Hongyadong, Chongqing, in 2035.</strong> It explores the gap between a drone successfully delivering a package and a person successfully reaching it. Through entrance confirmation, level-based directions, and station verification, the proposal makes the human side of the last mile part of the delivery experience.</p>
+<p><a href="downloads/final-project.pdf">Read the presentation</a> · <a href="downloads/final-executive-summary.pdf">Read the executive summary</a></p>
+<nav aria-label="On this page"><p><a href="#context">Background</a> · <a href="#research">Research</a> · <a href="#journey">User journey</a> · <a href="#approach">Design approach</a> · <a href="#development">Iterations</a> · <a href="#evaluation">Evaluation</a> · <a href="#conclusion">Conclusion</a></p></nav>
 
-  <p>Not started yet. This page fills in later in the semester.</p>
+<h2>Project overview</h2>
+<p>Imagine receiving a notification that your phone charger is ready at a drone collection station. You reach the correct building, but the collection point is several floors above you and accessed from a different street. The delivery system says the package has arrived; your journey is not over.</p>
+<p>Our project investigates this mismatch in a vertically layered urban environment. We are not designing the drone, its flight path, or the logistics network. We are designing the information and interactions that connect that network to the person collecting the parcel. The outcome is a proposed delivery-app flow supported by exploratory research, a reconstructed journey, interface iterations, and a simulated walkthrough.</p>
+<p><strong>Research question:</strong> How can a recipient locate and verify the correct collection point when street levels, building entrances, and pedestrian routes overlap vertically?</p>
 
-  <h2>The system</h2>
-  <p>What we picked and why.</p>
+<h2 id="context">Drone delivery network: the starting context</h2>
+<p>Our presentation begins with drone delivery applications in China, including Meituan's collection-station model in Shenzhen. In this model, aerial routes connect to designated collection points, and customers retrieve orders from those stations. The collection station is therefore not just a logistics endpoint: it is also a place that a person must find and use.</p>
+<p>This distinction shaped the project. A system can optimize the movement of a package without resolving the recipient's uncertainty about where to go. Delivery status needs to communicate more than “arrived.” It needs to connect a particular order to an understandable physical destination and a clear next action.</p>
 
-  <h2>What we found</h2>
-  <p>Research goes here. Photos, counts, quotes, documents.</p>
+<h2>Chongqing 2035: why Hongyadong?</h2>
+<p>We selected Hongyadong because its vertical setting makes the difference between geographic proximity and pedestrian access especially visible. In the project materials, Jiabin Road meets Level 1 and Cangbai Road meets Level 11. The same complex can be approached from different elevations, so two people can describe themselves as being “at Hongyadong” while standing ten levels apart.</p>
+<p>Our future scenario imagines autonomous drones delivering to designated stations across Chongqing's multi-level landscape. The example order is a phone charger waiting at a proposed L11 collection point. A recipient arriving from Jiabin Road at L1 must understand both the destination and the vertical transition required to reach it.</p>
+<figure class="project-figure">
+<a href="images/projects/final-context-03.jpg" target="_blank" rel="noopener"><img src="images/projects/final-context-03.jpg" alt="Chongqing 2035 slide identifying Hongyadong and the near-future delivery scenario" loading="lazy"></a>
+<figcaption>Presentation, slide 3: the place and scenario that frame the project. <a href="images/projects/final-context-03.jpg" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<p><strong>Scenario boundary:</strong> The L11 drone station and its route are proposed elements of a 2035 design scenario, not verified operating infrastructure at Hongyadong. The route illustration communicates a spatial relationship; it is not a surveyed pedestrian route.</p>
 
-  <h2>The problem</h2>
-  <p>What is wrong, who it affects, and the evidence.</p>
+<h2>The last mile in Chongqing</h2>
+<h3>What is the last mile?</h3>
+<p>For this project, we consider the last mile from the recipient's perspective: the final part of the process that turns an arrived package into a received package. Where a delivery ends at a shared station, the person still has to reach that station and complete the handoff.</p>
+<h3>The challenge of drone delivery</h3>
+<p>The drone and the person move through different networks. A drone may reach an upper-level station while a pedestrian approaches from a lower street. A flat map pin can indicate the right complex without explaining the entrance, floor, or vertical connection that makes the destination accessible.</p>
+<h3>The missing connection</h3>
+<p>The central problem is the information gap between delivery status and human movement. The recipient needs to answer three questions: Where is the package? Which entrance am I at? How do I know I have reached the right station? LevelSync brings those questions into one guided pickup sequence.</p>
 
-  <h2>What we made</h2>
-  <p>The prototype and how it works.</p>
+<h2 id="research">Research evidence and method</h2>
+<p>Our exploratory research combined secondary material about Hongyadong and drone collection stations with informal interviews with two friends who had visited Hongyadong. The presentation pairs images of the setting and a Shenzhen collection locker with accounts of uncertainty about floors and meeting points.</p>
+<p>One visitor's account concerns identifying the current level; the other concerns people arriving at the same named location from different elevations. These accounts helped us frame the problem as a mismatch between a shared place name and different physical positions. The photographs in the research slide come from the internet for illustration, not from team fieldwork.</p>
+<figure class="project-figure">
+<a href="images/projects/final-context-07.jpg" target="_blank" rel="noopener"><img src="images/projects/final-context-07.jpg" alt="Research slide combining Hongyadong, a Shenzhen drone locker, and two visitor interview excerpts" loading="lazy"></a>
+<figcaption>Presentation, slide 7: exploratory inputs. Illustrative internet photographs and two informal visitor interviews are different types of evidence. <a href="images/projects/final-context-07.jpg" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<p>The research is small and directional. It does not establish the frequency of navigation problems, represent all visitors, or verify a future drone-pickup service. We used it to develop a design question and requirements rather than to claim a measured impact.</p>
 
-  <h2>What testing showed</h2>
-  <p>Who tried it, what happened, what changed.</p>
+<h2>Four findings and their design implications</h2>
+<h3>01 — One Destination, Multiple Levels</h3>
+<p>A building name alone can hide an entrance-level mismatch. The interface should pair the destination with its street and level: Cangbai Road · L11.</p>
 
+<h3>02 — Navigating Vertical Connections</h3>
+<p>Stairs and elevators determine how people move between elevations. The route needs a clear starting point and destination, while actual connections and step-free options still require on-site verification.</p>
+
+<h3>03 — Landmarks as Navigation Cues</h3>
+<p>Recognizable landmarks help people make spatial decisions. Street names and entrance labels should complement 3D visualizations rather than requiring users to interpret spatial diagrams alone.</p>
+
+<h3>04 — Beyond Drone Arrival</h3>
+<p>The delivery journey does not end when the drone arrives. Order information, pedestrian navigation, station verification, and pickup confirmation should form one connected experience.</p>
+
+<h2>Who we are designing for</h2>
+<h3>The first-time visitor</h3>
+<p>This person is unfamiliar with Hongyadong's vertical streets and wants to reach the correct pickup level. A nearby map pin may hide the fact that the collection station uses another entrance. The design should make the floor and street explicit and offer clear text alongside visual directions. Step-free route information is an important requirement for future validation.</p>
+<h3>The local resident</h3>
+<p>This person knows the area but may be new to drone pickup or coordinating collection with a visiting friend. “At the entrance” can refer to different places. Consistent station, street, and level labels help both people refer to the same destination. Readable text and an alternative to 3D visualization support a broader range of users.</p>
+<p>These are design profiles used to organize needs, not statistically validated user segments.</p>
+
+<h2 id="journey">Today: finding the right entrance</h2>
+<p>The reconstructed current journey begins with receiving a location, following a map pin, and reaching an entrance. The critical decision comes next: is this the correct level? If so, the person can meet or collect. If not, they may need to call, share a photograph, or find stairs or a lift before trying again.</p>
+<figure class="project-figure">
+<a href="images/projects/final-context-10.jpg" target="_blank" rel="noopener"><img src="images/projects/final-context-10.jpg" alt="Reconstructed pickup journey with a same-level decision and a recovery loop through calls, photos, stairs or a lift" loading="lazy"></a>
+<figcaption>Presentation, slide 10: the reconstructed journey identifies the level mismatch as a decision point, not just a longer route. <a href="images/projects/final-context-10.jpg" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<p>The avoidable effort is working out which level “here” means. Our proposed flow moves entrance confirmation earlier, before the recipient follows directions that may start from the wrong place. The journey is a research-informed reconstruction, not a record of an observed drone pickup at Hongyadong.</p>
+
+<h2 id="approach">Connecting drone delivery and human wayfinding</h2>
+<h3>Spatial wayfinding</h3>
+<p>A vertical visualization makes the relationship between L1 and L11 visible. Starting and destination labels explain the same relationship in text. The purpose is to help the recipient understand the level change, not to present a decorative model or imply verified turn-by-turn routing.</p>
+<h3>QR-based station verification</h3>
+<p>A station code provides a proposed confirmation point at arrival. It checks whether the recipient is at the intended collection station and creates a meaningful response when a different code is scanned. In the prototype, this interaction uses sample codes rather than an operational station system.</p>
+<h3>Human–drone coordination</h3>
+<p>Delivery status remains connected to pickup location and directions. The recipient can move from a ready order to entrance confirmation, guidance, and station verification without interpreting a separate location message. Completing the physical handoff would require a further receipt-confirmation state.</p>
+
+<h2>Two approaches, one selected direction</h2>
+<p>We considered a scrolling story that explains vertical urban space and a guided pickup flow inside a delivery app. The story could build understanding of the setting, but exploration would come before the pickup task. We selected the app direction because it organizes information around the recipient's immediate goal while moving through the city.</p>
+<p>This choice narrowed the scope. Instead of building a general navigation platform, LevelSync focuses on one order, a known pickup destination, two possible starting entrances, and confirmation at the station.</p>
+
+<h2 id="development">Design development: from sketch to integrated flow</h2>
+<h3>Sketch: define the pickup sequence</h3>
+<figure class="project-figure">
+<a href="images/projects/levelsync-sketch.png" target="_blank" rel="noopener"><img src="images/projects/levelsync-sketch.png" alt="Hand-drawn readiness, current-location, destination and QR screens" loading="lazy"></a>
+<figcaption>The sketch establishes the sequence before visual refinement: readiness, location, directions, and verification. <a href="images/projects/levelsync-sketch.png" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<h3>First draft: introduce floor cues and a 3D route</h3>
+<figure class="project-figure">
+<a href="images/projects/levelsync-first-draft.png" target="_blank" rel="noopener"><img src="images/projects/levelsync-first-draft.png" alt="Early LevelSync interface with a vertical building visualization" loading="lazy"></a>
+<figcaption>Archived early draft. Its L10/L11 legend is inconsistent; the intended pickup destination is L11. <a href="images/projects/levelsync-first-draft.png" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<p>The early draft makes vertical separation visible, but also shows why terminology must be checked across every screen. A mismatch between a route legend and the destination label can undermine confidence even when the overall visualization is clear.</p>
+<h3>Refinement: make the next action explicit</h3>
+<figure class="project-figure">
+<a href="images/projects/levelsync-refined.png" target="_blank" rel="noopener"><img src="images/projects/levelsync-refined.png" alt="Refined LevelSync screens with pickup level, entrance confirmation and station verification" loading="lazy"></a>
+<figcaption>The refinement emphasizes L11, clearer action wording, and an alternative for recipients already at the upper entrance. <a href="images/projects/levelsync-refined.png" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<p>The emphasis shifts from explaining the building to supporting a decision: identify the starting entrance, understand whether a route is needed, and move toward verification.</p>
+
+<h2>The proposed pickup experience</h2>
+<figure class="project-figure">
+<a href="images/projects/levelsync-main-flow.png" target="_blank" rel="noopener"><img src="images/projects/levelsync-main-flow.png" alt="Latest mobile flow showing order details, entrance choice, directions, sample scan and verified station" loading="lazy"></a>
+<figcaption>The latest supplied main-flow screens integrate spatial guidance with the order. <a href="images/projects/levelsync-main-flow.png" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<ol>
+<li><strong>Open the ready order.</strong> The phone charger appears with its pickup station, entrance, and level.</li>
+<li><strong>Confirm the starting entrance.</strong> Distinguish Jiabin Road L1 from Cangbai Road L11. Someone already upstairs should not be sent through an unnecessary route.</li>
+<li><strong>Understand the level change.</strong> The route view pairs a vertical diagram with starting and destination labels.</li>
+<li><strong>Verify the station.</strong> A sample-code interaction checks the intended collection point.</li>
+<li><strong>Return with clear feedback.</strong> The order shows “Station verified.” This confirms the location, not that the package has already been received.</li>
+</ol>
+
+<h2>Recovery when the journey does not go as planned</h2>
+<figure class="project-figure">
+<a href="images/projects/levelsync-recovery.png" target="_blank" rel="noopener"><img src="images/projects/levelsync-recovery.png" alt="Order list and wrong-station recovery with intended destination, directions and Scan again" loading="lazy"></a>
+<figcaption>The latest recovery screen retains the intended destination and offers a next action. <a href="images/projects/levelsync-recovery.png" target="_blank" rel="noopener">View full size</a>.</figcaption>
+</figure>
+<p>For a wrong-station scan, the interface shows the expected station, street, and level, then offers directions or another scan. If a future system can reliably identify the scanned location, it could additionally explain the current level and reroute from there.</p>
+<p>The slides also propose retrying or manually entering a station ID when scanning fails, and confirming receipt after station verification. Those extensions are not demonstrated as working features in the supplied screens. They identify what is needed to complete the service loop beyond the successful scan.</p>
+
+<h2 id="evaluation">Simulated walkthrough and revision priorities</h2>
+<p>The slides document a simulated walkthrough using three pseudonyms. It examines three questions: where to find directions when an order is ready, whether a recipient already at L11 can skip the route, and how to recover after scanning the wrong code. It is not evidence of a completed independent field test or measured usability gains.</p>
+<ul>
+<li><strong>Getting started:</strong> keep the pickup floor and directions action together so the next step is visible from the order.</li>
+<li><strong>Already upstairs:</strong> make the L11 shortcut discoverable rather than placing it below a dominant route action.</li>
+<li><strong>At the wrong station:</strong> explain the mismatch and provide a route back to the intended destination, not only an error message.</li>
+</ul>
+<p>A next evaluation should recruit people outside the team and observe these tasks without coaching. It should record uncertainty, mistaken choices, and recovery behavior, including situations where a person cannot use the illustrated route or scan a code. The assignment's testing requirement is not treated here as proof that this study has already taken place.</p>
+
+<h2 id="conclusion">Conclusion: the last mile is also a human journey</h2>
+<p>LevelSync connects a delivery notification to spatial understanding and station confirmation. Its contribution is not a new drone network, but a focused proposal for helping people understand the final part of an automated service. The research context explains the need; the reconstructed journey identifies the decision point; the prototype responds with entrance, level, and verification information; and the walkthrough exposes questions for the next research cycle.</p>
+<p>The proposal remains speculative. Real pedestrian routes, step-free access, station identity, camera scanning, and delivery-system integration require validation. Station verification must also remain distinct from receipt confirmation. A complete operational experience would close that final handoff before marking an order “Collected.”</p>
+<p>The broader lesson is that efficient movement of machines does not automatically produce a clear experience for people. The last mile includes the journey a recipient must understand and complete to receive a package.</p>
+
+<h2>Project materials and reflections</h2>
+<p>This case study follows the structure of our team presentation and executive summary. Original presentation images are retained as project evidence; the interface images show development rather than verified infrastructure.</p>
+<ul>
+<li><a href="downloads/final-project.pdf">Drone Delivery and Human Wayfinding: presentation</a></li>
+<li><a href="downloads/final-executive-summary.pdf">Final project executive summary</a></li>
+<li><a href="entries/2026-12-10-designing-for-recovery.html">Final reflection: research, wayfinding, and the last-mile handoff</a></li>
+<li><a href="entries/2026-12-10-levelsync-iterations.html">LevelSync iteration reflection</a></li>
+</ul>
 </main>
 
 <footer>

@@ -169,3 +169,14 @@ button:hover, button:focus {
 }
 
 /* Leave header background untouched (do not invert header colors) */
+
+/* Project documentation: preserve the existing serif and warm-red palette. */
+.project-lead { font-size: 1.6rem; line-height: 1.35; }
+.eyebrow { color: var(--text-light); }
+.project-figure { margin: 2rem 0 3rem; }
+.project-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
+.project-figure figcaption { line-height: 1.5; margin-top: .65rem; }
+main li { margin-bottom: .85rem; }
+img { max-width: 100%; height: auto; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 600px) { h1 { font-size: 2.1rem; } .project-lead { font-size: 1.35rem; } }
